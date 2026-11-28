@@ -2,21 +2,22 @@
 
 🌱 I’m interested in opensource contribute
 
-<details>
-  <summary>2024</summary>
+<details open>
+  <summary>2026</summary>
 
-  - playwright
-    - [feat(expect): Make toPass's option configurable by TestConfig](https://github.com/microsoft/playwright/pull/28231)
-    - [feat(ui-mode): add key shortcuts for playwright uI test runner](https://github.com/microsoft/playwright/pull/29868)
-    - [fix(html-reporter): add filter for anonymous describe](https://github.com/microsoft/playwright/pull/30621)
-  - querydsl
-    - [jdk21 compatibility](https://github.com/querydsl/querydsl/pull/3705)
-  - valkey.io
-    - [List test files dynamically](https://github.com/valkey-io/valkey/pull/313)
-  - redis
-    - [List test files dynamically](https://github.com/redis/redis/pull/13220)
-  - mockito
-    - [Fixes #3331 : Fix AdditionalMatchers.and() and AdditionalMatchers.or() not to swap the order of matchers](https://github.com/mockito/mockito/pull/3335)
+  - OpenJDK
+    - [8372040: Remove Prefetch header vs inline header separation](https://github.com/openjdk/jdk/pull/29096)
+    - [8377309: Remove PhaseIterGVN::verify_Identity_for exclusion for Min/Max find identity op](https://github.com/openjdk/jdk/pull/29863)
+    - [8378128: Make PLABStats data members private](https://github.com/openjdk/jdk/pull/29982)
+    - [8379873: Remove undefined debugging declarations in os_windows.cpp](https://github.com/openjdk/jdk/pull/30428)
+    - [8381924: Fix include guard in lambdaProxyClassDictionary.hpp](https://github.com/openjdk/jdk/pull/30689)
+    - [8382312: Cleanup instanceKlass dead code](https://github.com/openjdk/jdk/pull/30810)
+    - [8392942: C2: Missed Ideal optimization opportunity for ConvL2I](https://github.com/openjdk/jdk/pull/33194)
+    - [8367717: Cleanup atomic_copy64](https://github.com/openjdk/jdk/pull/27642)
+    - [8379512: C2: Remove macro node flag once a node is removed from Compile::_macro_nodes- #31110](https://github.com/openjdk/jdk/pull/31110)
+    - [8394468: Compiler Bug "Invalid pool entry"](https://github.com/openjdk/jdk/pull/33555)
+    - [8379513: C2: guaranteed_safepoint() should also handle boxing methods](https://github.com/openjdk/jdk/pull/33660)
+
 </details>
 
 <details open>
@@ -39,22 +40,21 @@
 
 </details>
 
-<details open>
-  <summary>2026</summary>
+<details>
+  <summary>2024</summary>
 
-  - OpenJDK
-    - [8372040: Remove Prefetch header vs inline header separation](https://github.com/openjdk/jdk/pull/29096)
-    - [8377309: Remove PhaseIterGVN::verify_Identity_for exclusion for Min/Max find identity op](https://github.com/openjdk/jdk/pull/29863)
-    - [8378128: Make PLABStats data members private](https://github.com/openjdk/jdk/pull/29982)
-    - [8379873: Remove undefined debugging declarations in os_windows.cpp](https://github.com/openjdk/jdk/pull/30428)
-    - [8381924: Fix include guard in lambdaProxyClassDictionary.hpp](https://github.com/openjdk/jdk/pull/30689)
-    - [8382312: Cleanup instanceKlass dead code](https://github.com/openjdk/jdk/pull/30810)
-    - [8392942: C2: Missed Ideal optimization opportunity for ConvL2I](https://github.com/openjdk/jdk/pull/33194)
-    - [8367717: Cleanup atomic_copy64](https://github.com/openjdk/jdk/pull/27642)
-    - [8379512: C2: Remove macro node flag once a node is removed from Compile::_macro_nodes- #31110](https://github.com/openjdk/jdk/pull/31110)
-    - [8394468: Compiler Bug "Invalid pool entry"](https://github.com/openjdk/jdk/pull/33555)
-    - [8379513: C2: guaranteed_safepoint() should also handle boxing methods](https://github.com/openjdk/jdk/pull/33660)
-
+  - playwright
+    - [feat(expect): Make toPass's option configurable by TestConfig](https://github.com/microsoft/playwright/pull/28231)
+    - [feat(ui-mode): add key shortcuts for playwright uI test runner](https://github.com/microsoft/playwright/pull/29868)
+    - [fix(html-reporter): add filter for anonymous describe](https://github.com/microsoft/playwright/pull/30621)
+  - querydsl
+    - [jdk21 compatibility](https://github.com/querydsl/querydsl/pull/3705)
+  - valkey.io
+    - [List test files dynamically](https://github.com/valkey-io/valkey/pull/313)
+  - redis
+    - [List test files dynamically](https://github.com/redis/redis/pull/13220)
+  - mockito
+    - [Fixes #3331 : Fix AdditionalMatchers.and() and AdditionalMatchers.or() not to swap the order of matchers](https://github.com/mockito/mockito/pull/3335)
 </details>
 
 ---
