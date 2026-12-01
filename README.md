@@ -18,6 +18,7 @@
     - [8394468: Compiler Bug "Invalid pool entry"](https://github.com/openjdk/jdk/pull/33555)
     - [8379513: C2: guaranteed_safepoint() should also handle boxing methods](https://github.com/openjdk/jdk/pull/33660)
     - [8371407: TemplateFramework: replace internal RuntimeException with custom error](https://github.com/openjdk/jdk/pull/33192)
+    - [8395950: C2: generate_slow_arraycopy segfault when clone CallProjections.fallthrough_memproj is null- #34108](https://github.com/openjdk/jdk/pull/34108)
 
 </details>
 
