@@ -14,11 +14,12 @@
     - [8382312: Cleanup instanceKlass dead code](https://github.com/openjdk/jdk/pull/30810)
     - [8392942: C2: Missed Ideal optimization opportunity for ConvL2I](https://github.com/openjdk/jdk/pull/33194)
     - [8367717: Cleanup atomic_copy64](https://github.com/openjdk/jdk/pull/27642)
-    - [8379512: C2: Remove macro node flag once a node is removed from Compile::_macro_nodes- #31110](https://github.com/openjdk/jdk/pull/31110)
+    - [8379512: C2: Remove macro node flag once a node is removed from Compile::_macro_nodes](https://github.com/openjdk/jdk/pull/31110)
     - [8394468: Compiler Bug "Invalid pool entry"](https://github.com/openjdk/jdk/pull/33555)
     - [8379513: C2: guaranteed_safepoint() should also handle boxing methods](https://github.com/openjdk/jdk/pull/33660)
     - [8371407: TemplateFramework: replace internal RuntimeException with custom error](https://github.com/openjdk/jdk/pull/33192)
     - [8395950: C2: generate_slow_arraycopy segfault when clone CallProjections.fallthrough_memproj is null](https://github.com/openjdk/jdk/pull/34108)
+    - [8394577: VectorAPI: Serviceability agent is missing type support for Location::vector](https://github.com/openjdk/jdk/pull/33665)
 
 </details>
 
