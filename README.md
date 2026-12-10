@@ -12,6 +12,8 @@
     - [8379873: Remove undefined debugging declarations in os_windows.cpp](https://github.com/openjdk/jdk/pull/30428)
     - [8381924: Fix include guard in lambdaProxyClassDictionary.hpp](https://github.com/openjdk/jdk/pull/30689)
     - [8382312: Cleanup instanceKlass dead code](https://github.com/openjdk/jdk/pull/30810)
+    - [8379867: C2 VectorAPI: Rename TypeVectMask -> TypePVectMask for clarity](https://github.com/openjdk/jdk/pull/30812)
+    - [8382880: C2: Remove unused Final_Reshape_Counts::get*count() methods](https://github.com/openjdk/jdk/pull/30933)
     - [8392942: C2: Missed Ideal optimization opportunity for ConvL2I](https://github.com/openjdk/jdk/pull/33194)
     - [8367717: Cleanup atomic_copy64](https://github.com/openjdk/jdk/pull/27642)
     - [8379512: C2: Remove macro node flag once a node is removed from Compile::_macro_nodes](https://github.com/openjdk/jdk/pull/31110)
