@@ -22,6 +22,7 @@
     - [8371407: TemplateFramework: replace internal RuntimeException with custom error](https://github.com/openjdk/jdk/pull/33192)
     - [8395950: C2: generate_slow_arraycopy segfault when clone CallProjections.fallthrough_memproj is null](https://github.com/openjdk/jdk/pull/34108)
     - [8394577: VectorAPI: Serviceability agent is missing type support for Location::vector](https://github.com/openjdk/jdk/pull/33665)
+    - [8397474: C2 corrupts arraycopy results with mismatched loads](https://github.com/openjdk/jdk/pull/34111)
 
 </details>
 
