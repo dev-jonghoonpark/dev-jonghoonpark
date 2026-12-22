@@ -24,6 +24,7 @@
     - [8394577: VectorAPI: Serviceability agent is missing type support for Location::vector](https://github.com/openjdk/jdk/pull/33665)
     - [8397474: C2 corrupts arraycopy results with mismatched loads](https://github.com/openjdk/jdk/pull/34111)
     - [8398753: C2: Wrong result with conditional-add](https://github.com/openjdk/jdk/pull/34239)
+    - [8399845: Test serviceability/sa/TestVectorDebugInfoDecode.java failed: missing decoded vectors](https://github.com/openjdk/jdk/pull/34473)
 
 </details>
 
