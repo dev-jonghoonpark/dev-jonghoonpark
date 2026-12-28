@@ -2,6 +2,14 @@
 
 🌱 I’m interested in opensource contribute
 
+<a href="https://dev-jonghoonpark.github.io/oss-rank/u/dev-jonghoonpark/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://oss-rank-vercel.vercel.app/card.svg?u=dev-jonghoonpark&theme=dark&repos=openjdk/jdk,spring-projects/spring-ai">
+    <img src="https://oss-rank-vercel.vercel.app/card.svg?u=dev-jonghoonpark&repos=openjdk/jdk,spring-projects/spring-ai" alt="OSS Rank">
+  </picture>
+</a>
+
+
 <details open>
   <summary>2026</summary>
 
@@ -28,7 +36,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary>2025</summary>
 
   - OpenJDK
